@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Star Rating Component ⭐</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-card">
+        <!-- Header -->
+        <header class="app-header">
+            <span class="badge">kikisaja No. 175</span>
+            <h1>⭐ STAR RATING WIDGET</h1>
+            <p>Beri penilaian bintang untuk pengalaman belajarmu hari ini!</p>
+        </header>
+
+        <!-- Arena Bintang Interaktif -->
+        <div class="rating-arena">
+            <div class="stars-row" id="stars-row">
+                <button type="button" class="star-btn" data-value="1" aria-label="1 Bintang">★</button>
+                <button type="button" class="star-btn" data-value="2" aria-label="2 Bintang">★</button>
+                <button type="button" class="star-btn" data-value="3" aria-label="3 Bintang">★</button>
+                <button type="button" class="star-btn" data-value="4" aria-label="4 Bintang">★</button>
+                <button type="button" class="star-btn" data-value="5" aria-label="5 Bintang">★</button>
+            </div>
+
+            <!-- Label Status Ulasan -->
+            <div class="rating-badge" id="rating-label">Pilih jumlah bintang ✨</div>
+        </div>
+
+        <!-- Kotak Ulasan Tambahan -->
+        <div class="review-form">
+            <label for="review-note">Catatan Ulasan (Opsional):</label>
+            <textarea id="review-note" placeholder="Tulis kesan atau masukanmu di sini..."></textarea>
+            <button type="button" id="btn-submit" class="btn-submit" disabled>🚀 KIRIM PENILAIAN</button>
+        </div>
+
+        <!-- Hasil Kiriman Terakhir -->
+        <div class="submitted-box hidden" id="submitted-box">
+            <div class="submitted-header">
+                <strong>Ulasan Terkirim!</strong>
+                <span id="submitted-stars">⭐⭐⭐⭐⭐</span>
+            </div>
+            <p id="submitted-text">Terima kasih atas penilaianmu!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
